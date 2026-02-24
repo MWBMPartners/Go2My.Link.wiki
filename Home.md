@@ -19,6 +19,7 @@ Welcome to the **Go2My.Link** developer wiki — the central knowledge base for 
 - [[Authentication]] — Auth engine, sessions, and forced password reset
 - [[Organisations]] — Multi-tenancy, invitations, custom domains
 - [[Compliance]] — DNT/GPC, cookie consent, data rights, legal documents
+- [[Branding]] — Logo integration, BrandKit assets, landing pages
 
 ## 🔒 Security
 
