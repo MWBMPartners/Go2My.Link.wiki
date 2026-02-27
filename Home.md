@@ -14,6 +14,8 @@ Welcome to the **Go2My.Link** developer wiki — the central knowledge base for 
 
 ## 🏗️ Architecture
 
+- [[Redirect Engine]] — Component B: URL resolution, UTM capture, destination forwarding
+- [[Analytics]] — Click tracking, UTM parameters, third-party click IDs, privacy
 - [[Email System]] — Multipart MIME email with AMP support
 - [[Breach Response]] — Mass credential reset system
 - [[Authentication]] — Auth engine, sessions, and forced password reset
